@@ -1,0 +1,62 @@
+
+ body{
+    background: linear-gradient(to left,skyblue,lightgreen);
+    padding:20px;
+    margin: auto;
+ }
+ form{
+    border:3px solid black;
+    padding: 10px;
+    margin:10px;
+    box-shadow: 5px 5px 5px pink;
+ }
+ header{
+    text-align: center;
+    color:rgb(226, 43, 131);
+    /* animation: 5s linear 2s infinite running mySlide; */
+    top:0px;
+    bottom:0px;
+     
+    text-shadow: 1px 1px 1px black,2px 2px 2px yellow;
+    
+ }
+ 
+
+ h5{
+    font-weight: bold;
+    font-size: large;
+    background-color: rgb(141, 190, 190);
+ }
+ label{
+    display: inline-block;
+    width: 150px;
+    margin-top: 10px;
+    margin-left: 50px;
+ }
+ input, select, textarea{
+margin: 4px;
+padding:4px;
+border: 1px solid black;
+width: 200px;
+
+ }
+ textarea{
+    width: 70%;
+    resize: none;
+ }
+ footer{
+    text-align: center;
+
+ }
+ button{
+    width:100px;
+    height: 30px;
+    margin-top: 6px;
+    border-style: dashed;
+    border-radius: 4px;
+    background-color: blueviolet;
+    color:aliceblue;
+ }
+ button:hover{
+    color:rgb(255, 0, 174);
+ }

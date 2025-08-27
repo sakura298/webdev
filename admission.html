@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="admission.css">
+</head>
+
+<body>
+    <HEADER>
+        <marquee behavior="scroll" direction="left">
+            <h2>STUDENT REGISTRATION FORM</h2>
+        </marquee>
+    </HEADER>
+    <form action="login.html">
+        <MAIN>
+            <H5>BASIC INFORMATION</H5>
+
+
+            <label for="first">First name</label>
+            <input type="text" id="first" required>
+            <label for="middle">Middle name</label>
+            <input type="text" id="middle" required>
+            <label for="last">Last name</label>
+            <input type="text" id="last" required>
+
+            <div>
+                <label for="roll">Roll no.</label>
+                <input type="text" id="roll" required>
+            </div>
+            <div>
+                <label for="email">Email ID</label>
+                <input type="email" id="email" required>
+            </div>
+            <div>
+                <label for="phone">Phone no.</label>
+                <input type="tel" id="phone" required>
+            </div>
+            <div>
+                <label for="userid">User ID</label>
+                <input type="text" id="userid" required>
+            </div>
+            <div>
+                <label for="password">Enter password</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <div>
+                <label for="repassword">Re-Enter password</label>
+                <input type="password" id="repassword" required>
+            </div>
+            <label for="branch">Branch</label>
+            <select id="branch" required>
+                <option value="CSE">CSE</option>
+                <option value="EE">EE</option>
+                <option value="ECE">ECE</option>
+                <option value="CE">CE</option>
+                <option value="ME">ME</option>
+            </select>
+            <label for="year">Year of studying</label>
+            <select id="year">
+                <option value="first">first</option>
+                <option value="second">second</option>
+                <option value="third">third</option>
+                <option value="fourth">fourth</option>
+            </select>
+            <div>
+                <label for="image">Upload your photo</label>
+                <input type="file" id="image" accept="image/*">
+            </div>
+            <br>
+            <h5>Personal details</h5>
+            <div><label for="father">Father name</label>
+                <input type="text" id="father" required>
+                <label for="fcontact">Contact no.</label>
+                <input type="tel" id="fcontact" required>
+            </div>
+            <div><label for="mother">Mother name</label>
+                <input type="text" id="mother" required>
+                <label for="mcontact">Contact no.</label>
+                <input type="tel" id="mcontact" required>
+            </div>
+            <div>
+                <label for="dob">Date of birth</label>
+                <input type="date" id="dob" required>
+                <label for="aadhar">Aadhar no.</label>
+                <input type="number" id="aadhar" required>
+            </div>
+            <br>
+            <h5>Address</h5>
+            <div>
+                <label for="add1">Address1</label>
+                <textarea id="add1" cols="150" rows="3"></textarea>
+            </div>
+
+            <div>
+                <label for="add2">Address2</label>
+                <textarea id="add2" cols="150" rows="3"></textarea>
+            </div>
+        </MAIN>
+        <footer>
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </footer>
+    </form>
+</body>
+
+</html>

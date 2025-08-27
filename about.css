@@ -1,0 +1,9 @@
+body{
+    background: linear-gradient(White,rgb(148, 76, 148));
+    background-repeat: no repeat;
+    background-attachment: fixed;
+}
+h2{
+    color:black;
+    background-color: rgb(212, 155, 212);
+}

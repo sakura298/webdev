@@ -1,0 +1,13 @@
+body{
+    background: linear-gradient(skyblue,white);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+h4{
+    background-color: rgb(148, 184, 197);
+   
+}
+h2{
+    text-align: center;
+    color: blue;
+}
